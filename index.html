@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeWithMech — Modern Websites That Grow Your Business</title>
+<meta name="description" content="CodeWithMech designs and builds modern, fast, animated websites for restaurants, cafes, clubs, hotels, salons, gyms, real estate agencies and clinics.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader__mark">
+    <span>Code</span><span class="accent">With</span><span>Mech</span>
+  </div>
+  <div class="preloader__bar"><div class="preloader__bar-fill" id="preloaderFill"></div></div>
+</div>
+
+<!-- ============ CURSOR GLOW ============ -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#top" class="navbar__logo">Code<span class="accent">With</span>Mech</a>
+
+    <nav class="navbar__links" id="navLinks">
+      <a href="#about" data-nav>About</a>
+      <a href="#services" data-nav>Services</a>
+      <a href="#portfolio" data-nav>Work</a>
+      <a href="#process" data-nav>Process</a>
+      <a href="#testimonials" data-nav>Reviews</a>
+      <a href="#faq" data-nav>FAQ</a>
+    </nav>
+
+    <a href="#contact" class="btn btn--small btn--outline navbar__cta magnetic">
+      <span>Let's Talk</span>
+    </a>
+
+    <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="navbar__mobile" id="navMobile">
+    <a href="#about" data-nav>About</a>
+    <a href="#services" data-nav>Services</a>
+    <a href="#portfolio" data-nav>Work</a>
+    <a href="#process" data-nav>Process</a>
+    <a href="#testimonials" data-nav>Reviews</a>
+    <a href="#faq" data-nav>FAQ</a>
+    <a href="#contact" data-nav>Contact</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__grid"></div>
+      <div class="blob blob--one"></div>
+      <div class="blob blob--two"></div>
+      <canvas id="particles"></canvas>
+    </div>
+
+    <div class="hero__content container">
+      <p class="eyebrow reveal-up"><span class="dot"></span>Website Design &amp; Development Studio</p>
+
+      <h1 class="hero__title">
+        <span class="line"><span class="reveal-text">Websites That Make</span></span>
+        <span class="line"><span class="reveal-text">Businesses <em class="accent-text">Stand&nbsp;Out.</em></span></span>
+      </h1>
+
+      <p class="hero__sub reveal-up">
+        We build modern, fast, animated websites that help restaurants, hotels,
+        clubs, salons, gyms and local businesses attract more customers online.
+      </p>
+
+      <div class="hero__actions reveal-up">
+        <a href="#portfolio" class="btn btn--primary magnetic">
+          <span>View Portfolio</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn btn--ghost magnetic">
+          <span>Get a Free Consultation</span>
+        </a>
+      </div>
+
+      <div class="hero__stats reveal-up">
+        <div class="stat">
+          <span class="stat__num" data-counter data-target="120">0</span><span class="accent-text">+</span>
+          <span class="stat__label">Projects Launched</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-counter data-target="98">0</span><span class="accent-text">%</span>
+          <span class="stat__label">Client Satisfaction</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-counter data-target="7">0</span>
+          <span class="stat__label">Industries Served</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"><div class="hero__scroll-dot"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Restaurants</span><span>•</span><span>Cafes</span><span>•</span><span>Clubs</span><span>•</span>
+      <span>Hotels</span><span>•</span><span>Salons</span><span>•</span><span>Gyms</span><span>•</span>
+      <span>Real Estate</span><span>•</span><span>Clinics</span><span>•</span>
+      <span>Restaurants</span><span>•</span><span>Cafes</span><span>•</span><span>Clubs</span><span>•</span>
+      <span>Hotels</span><span>•</span><span>Salons</span><span>•</span><span>Gyms</span><span>•</span>
+      <span>Real Estate</span><span>•</span><span>Clinics</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__left">
+        <p class="eyebrow reveal-up"><span class="dot"></span>About Us</p>
+        <h2 class="section-title reveal-up">
+          A digital studio built for businesses that refuse to look ordinary online.
+        </h2>
+      </div>
+      <div class="about__right">
+        <p class="about__text reveal-up">
+          CodeWithMech is a modern web design &amp; development agency helping restaurants,
+          hotels, clubs, salons, gyms, clinics and real estate agencies build a powerful
+          online presence. We combine clean design, fast performance and thoughtful
+          animation to turn visitors into customers.
+        </p>
+        <p class="about__text reveal-up">
+          Every project we ship is mobile-first, built to load fast, and designed to make
+          a strong first impression — because for a local business, your website is often
+          the very first handshake with a new customer.
+        </p>
+        <div class="about__grid reveal-up">
+          <div class="about__item">
+            <span class="about__num">01</span>
+            <p>Strategy-led design, not templates</p>
+          </div>
+          <div class="about__item">
+            <span class="about__num">02</span>
+            <p>Built to convert visitors into leads</p>
+          </div>
+          <div class="about__item">
+            <span class="about__num">03</span>
+            <p>Fast, secure, and easy to maintain</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="dot"></span>Services</p>
+        <h2 class="section-title reveal-up">Everything your business needs to win online.</h2>
+      </div>
+
+      <div class="services__grid" id="servicesGrid">
+        <!-- Cards injected via markup below -->
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 9h18" stroke="currentColor" stroke-width="1.6"/><circle cx="6.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+          </div>
+          <h3>Website Design</h3>
+          <p>Custom, on-brand interfaces designed to look premium and build instant trust.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Website Development</h3>
+          <p>Clean, fast, and scalable code built with modern frameworks and best practices.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16M4 12h16M4 19h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Landing Pages</h3>
+          <p>High-converting single pages built to turn ad clicks into real customers.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V10l8-6 8 6v10M9 20v-6h6v6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Restaurant Websites</h3>
+          <p>Menus, reservations and mouth-watering visuals that fill up more tables.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 3v18M19 3v18M5 8h14M5 16h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Club Websites</h3>
+          <p>Bold, high-energy designs with event calendars, guest lists and ticketing.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-5h6v5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Hotel Websites</h3>
+          <p>Elegant booking-ready experiences that showcase every room and amenity.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M9 8h6M9 12h6M9 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Business Websites</h3>
+          <p>Professional sites for clinics, salons, gyms and agencies that build trust.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 12a9 9 0 1 0 9-9M3 12l4-2M3 12l4 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Website Redesign</h3>
+          <p>Give your outdated website a modern, fast, mobile-friendly makeover.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v4M12 17v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M3 12h4M17 12h4M4.2 19.8L7 17M17 7l2.8-2.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Website Maintenance</h3>
+          <p>Ongoing updates, backups and support so your site keeps running smoothly.</p>
+        </article>
+
+        <article class="service-card tilt-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>SEO Ready Websites</h3>
+          <p>Built with clean structure and speed in mind to help you rank on Google.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="dot"></span>Why Choose Us</p>
+        <h2 class="section-title reveal-up">Built different. Built to perform.</h2>
+      </div>
+
+      <div class="why__grid">
+        <div class="why-card reveal-up">
+          <span class="why-card__num">01</span>
+          <h3>Mobile First</h3>
+          <p>Designed for the screen most of your customers actually use.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <span class="why-card__num">02</span>
+          <h3>Lightning Fast</h3>
+          <p>Optimized code and assets so your site loads in a blink.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <span class="why-card__num">03</span>
+          <h3>Premium Design</h3>
+          <p>Interfaces that feel high-end and build instant credibility.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <span class="why-card__num">04</span>
+          <h3>SEO Optimized</h3>
+          <p>Structured to help your business get found on Google.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <span class="why-card__num">05</span>
+          <h3>Responsive</h3>
+          <p>Looks perfect on every device, from mobile to ultrawide.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <span class="why-card__num">06</span>
+          <h3>Affordable</h3>
+          <p>Premium quality delivered at pricing built for local businesses.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <span class="why-card__num">07</span>
+          <h3>Secure</h3>
+          <p>Modern hosting and best practices to keep your site protected.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <span class="why-card__num">08</span>
+          <h3>Modern Animations</h3>
+          <p>Subtle, premium motion that makes your brand memorable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="dot"></span>Selected Work</p>
+        <h2 class="section-title reveal-up">A few projects we're proud of.</h2>
+      </div>
+
+      <div class="portfolio__grid">
+
+        <article class="project-card tilt-card" data-tilt data-tag="Restaurant">
+          <div class="project-card__frame">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="mockup mockup--restaurant">
+              <div class="mockup__nav"><span>Maison</span><span>Menu · Reserve</span></div>
+              <div class="mockup__hero">
+                <p class="mockup__eyebrow">FINE DINING</p>
+                <h4>Taste, Refined.</h4>
+              </div>
+              <div class="mockup__row">
+                <div class="mockup__card"></div>
+                <div class="mockup__card"></div>
+                <div class="mockup__card"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Luxury Restaurant</h3>
+            <p>Menu showcase, online reservations &amp; ambience-driven visuals.</p>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt data-tag="Nightclub">
+          <div class="project-card__frame">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="mockup mockup--club">
+              <div class="mockup__nav"><span>NOIR</span><span>Events · Tickets</span></div>
+              <div class="mockup__hero">
+                <p class="mockup__eyebrow">EVERY SATURDAY</p>
+                <h4>After Dark.</h4>
+              </div>
+              <div class="mockup__row">
+                <div class="mockup__pill"></div>
+                <div class="mockup__pill"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Nightclub</h3>
+            <p>Bold, high-energy layout with events, guest lists and ticketing.</p>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt data-tag="Coffee Shop">
+          <div class="project-card__frame">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="mockup mockup--cafe">
+              <div class="mockup__nav"><span>Kaffe Co.</span><span>Story · Menu</span></div>
+              <div class="mockup__hero">
+                <p class="mockup__eyebrow">ROASTED DAILY</p>
+                <h4>Slow Mornings.</h4>
+              </div>
+              <div class="mockup__row">
+                <div class="mockup__card"></div>
+                <div class="mockup__card"></div>
+                <div class="mockup__card"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Coffee Shop</h3>
+            <p>Warm, inviting storytelling with an easy-to-browse menu.</p>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt data-tag="Fitness Gym">
+          <div class="project-card__frame">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="mockup mockup--gym">
+              <div class="mockup__nav"><span>FORGE</span><span>Classes · Join</span></div>
+              <div class="mockup__hero">
+                <p class="mockup__eyebrow">TRAIN HARDER</p>
+                <h4>No Excuses.</h4>
+              </div>
+              <div class="mockup__row">
+                <div class="mockup__pill"></div>
+                <div class="mockup__pill"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Fitness Gym</h3>
+            <p>High-contrast, motivating design with class schedules and sign-up.</p>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt data-tag="Luxury Hotel">
+          <div class="project-card__frame">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="mockup mockup--hotel">
+              <div class="mockup__nav"><span>The Aster</span><span>Rooms · Book</span></div>
+              <div class="mockup__hero">
+                <p class="mockup__eyebrow">FIVE STAR STAY</p>
+                <h4>Rest, Elevated.</h4>
+              </div>
+              <div class="mockup__row">
+                <div class="mockup__card"></div>
+                <div class="mockup__card"></div>
+                <div class="mockup__card"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Luxury Hotel</h3>
+            <p>Elegant room showcases with a seamless booking experience.</p>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" data-tilt data-tag="Real Estate">
+          <div class="project-card__frame">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="mockup mockup--realestate">
+              <div class="mockup__nav"><span>Domaine</span><span>Listings · Contact</span></div>
+              <div class="mockup__hero">
+                <p class="mockup__eyebrow">FIND YOUR PLACE</p>
+                <h4>Homes, Found.</h4>
+              </div>
+              <div class="mockup__row">
+                <div class="mockup__card"></div>
+                <div class="mockup__card"></div>
+                <div class="mockup__card"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <h3>Real Estate Agency</h3>
+            <p>Clean listing grids and property pages that convert browsers to buyers.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="dot"></span>Our Process</p>
+        <h2 class="section-title reveal-up">From idea to launch, in six clear steps.</h2>
+      </div>
+
+      <div class="timeline" id="timeline">
+        <div class="timeline__line"><div class="timeline__line-fill" id="timelineFill"></div></div>
+
+        <div class="timeline__item">
+          <span class="timeline__num">01</span>
+          <div class="timeline__dot"></div>
+          <div class="timeline__body">
+            <h3>Discovery</h3>
+            <p>We learn about your business, customers and goals.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__num">02</span>
+          <div class="timeline__dot"></div>
+          <div class="timeline__body">
+            <h3>Planning</h3>
+            <p>We map out structure, content and the right features.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__num">03</span>
+          <div class="timeline__dot"></div>
+          <div class="timeline__body">
+            <h3>Design</h3>
+            <p>We craft a custom look that matches your brand.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__num">04</span>
+          <div class="timeline__dot"></div>
+          <div class="timeline__body">
+            <h3>Development</h3>
+            <p>We build it clean, fast and fully responsive.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__num">05</span>
+          <div class="timeline__dot"></div>
+          <div class="timeline__body">
+            <h3>Launch</h3>
+            <p>We test everything and take your site live.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__num">06</span>
+          <div class="timeline__dot"></div>
+          <div class="timeline__body">
+            <h3>Support</h3>
+            <p>We stay on to maintain, update and improve your site.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="dot"></span>Testimonials</p>
+        <h2 class="section-title reveal-up">Trusted by business owners like you.</h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <blockquote class="testi-card reveal-up">
+          <p>"CodeWithMech redesigned our restaurant site and our online reservations
+          doubled within a month. It looks incredible on mobile too."</p>
+          <footer>
+            <div class="testi-card__avatar">R</div>
+            <div>
+              <cite>Rohan Malhotra</cite>
+              <span>Owner, Maison Restaurant</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testi-card reveal-up">
+          <p>"Professional, fast, and genuinely creative. Our gym's new website
+          finally feels as premium as our brand."</p>
+          <footer>
+            <div class="testi-card__avatar">S</div>
+            <div>
+              <cite>Sana Kapoor</cite>
+              <span>Founder, Forge Fitness</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testi-card reveal-up">
+          <p>"We went from an outdated site to something that actually gets us
+          leads on WhatsApp every single day. Worth every rupee."</p>
+          <footer>
+            <div class="testi-card__avatar">A</div>
+            <div>
+              <cite>Aditya Rao</cite>
+              <span>Director, Domaine Realty</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="container faq__inner">
+      <div class="section-head">
+        <p class="eyebrow reveal-up"><span class="dot"></span>FAQ</p>
+        <h2 class="section-title reveal-up">Good to know, before we start.</h2>
+      </div>
+
+      <div class="accordion" id="accordion">
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>How long does a website project take?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Most landing pages take 5–7 days, while full business websites
+            typically take 2–3 weeks depending on the number of pages and features.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Do you work with restaurants, clubs, and hotels specifically?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Yes — it's our specialty. We build menu pages, reservation flows,
+            event calendars, room showcases and booking-ready layouts tailored to
+            hospitality and local businesses.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Will my website work well on mobile phones?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Every site we build is mobile-first and tested across devices,
+            since most of your customers will find you on their phone.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>Can you help with ongoing updates after launch?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Yes, we offer maintenance plans that cover updates, backups,
+            small edits and performance monitoring after your site goes live.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__trigger" aria-expanded="false">
+            <span>How do I get started?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Just message us on WhatsApp or Instagram, or fill out the contact
+            form below — we'll set up a free consultation to understand your goals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__left">
+        <p class="eyebrow reveal-up"><span class="dot"></span>Get In Touch</p>
+        <h2 class="section-title reveal-up">Let's build something your customers remember.</h2>
+        <p class="contact__text reveal-up">
+          Tell us a bit about your business and we'll get back to you with a free
+          consultation — usually within a few hours.
+        </p>
+
+        <div class="contact__quick reveal-up">
+          <a href="https://wa.me/910000000000" target="_blank" rel="noopener" class="btn btn--primary magnetic">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 2.9 17.3L2 22l4.8-1.3A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-3 .8.8-2.9-.2-.3A9 9 0 1 1 12 20.5Zm5-6.7c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.4.8-1.4.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-1 1-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.1.2-1.3-.1-.1-.3-.2-.6-.3Z"/></svg>
+            <span>Chat on WhatsApp</span>
+          </a>
+          <a href="https://instagram.com/codewithmech" target="_blank" rel="noopener" class="btn btn--ghost magnetic">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+            <span>Message on Instagram</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact__form reveal-up" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="business">Business Name</label>
+            <input type="text" id="business" name="business" placeholder="Your business name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@business.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full magnetic">
+          <span>Send Message</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="navbar__logo">Code<span class="accent">With</span>Mech</a>
+      <p>Modern websites that grow your business.</p>
+    </div>
+
+    <div class="footer__col">
+      <h4>Navigation</h4>
+      <a href="#about">About</a>
+      <a href="#portfolio">Work</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Services</h4>
+      <a href="#services">Website Design</a>
+      <a href="#services">Website Development</a>
+      <a href="#services">Landing Pages</a>
+      <a href="#services">SEO Ready Websites</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Connect</h4>
+      <a href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://instagram.com/codewithmech" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>&copy; <span id="year"></span> CodeWithMech. All rights reserved.</p>
+    <p>Designed &amp; built by CodeWithMech.</p>
+  </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
